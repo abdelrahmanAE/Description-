@@ -1,34 +1,66 @@
-# Hi there 👋, I'm Abdelrahman Elgammal!
+<h1 align="center">👋 Hey, I'm <b>Abdelrahman Elgammal</b></h1>
 
-### 💻 Software Engineer & Competitive Programmer 🚀
+<h3 align="center">💻 Software Engineer | ⚔ Competitive Programmer</h3>
 
-I build robust, efficient software solutions using solid principles, backed by a strong foundation in Data Structures and Algorithms.
-
----
-
-### 💡 Core Expertise and Technologies:
-
-My technical focus spans efficient backend systems and modern web technologies:
-
-| Category | Skills & Tools |
-| :--- | :--- |
-| **Languages** | **C++** (Primary), **C#**, **Java**, **JavaScript**, SQL |
-| **Foundations** | **OOP**, **Data Structures & Algorithms (DSA)**, **SOLID Principles** |
-| **Web Basics** | HTML5, CSS3, Modern JavaScript |
-| **Databases** | Database Design, SQL, $\text{RDBMS}$ concepts |
-| **Programming Style** | Competitive Programming (CP) - focused on optimal time/space complexity. |
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=abdelrahmanelgammal&style=for-the-badge" />
+  <img src="https://img.shields.io/github/followers/abdelrahmanelgammal?style=for-the-badge" />
+</p>
 
 ---
 
-### 🏆 Competitive Programming & Problem Solving:
+### 🚀 About Me
+- 💡 Passionate about clean architecture & scalable systems  
+- 🧠 Strong in **OOP, DSA, Design Patterns & SOLID Principles**  
+- 🏆 Solving algorithmic problems & competing in programming contests  
+- 📚 Always exploring new technologies & improving my craft  
 
-I leverage my experience in CP to tackle engineering challenges with an emphasis on **performance** and **efficiency**.
+---
 
-### 🤝 Let's Connect:
+### 🛠 Tech Stack
 
-* **LinkedIn:** [https://www.linkedin.com/in/abdelrahmanelgammalae](https://www.linkedin.com/in/abdelrahmanelgammalae)
-* **Email:** [Your Professional Email Here]
-* **Current Projects:** Exploring new applications of $\text{DSA}$ in modern software architecture.
+#### **💻 Programming Languages**
+<p>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
+
+#### **🌐 Web Development**
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+</p>
+
+#### **🗄 Databases**
+<p>
+  <img src="https://img.shields.io/badge/SQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
+</p>
+
+#### **⚙ Concepts**
+- 🧱 Object-Oriented Programming  
+- 🔥 Data Structures & Algorithms  
+- 🧩 SOLID Principles  
+- 🏗 Software Architecture & System Design  
+
+---
+
+### 🔗 Connect With Me
+<p>
+  <a href="https://www.linkedin.com/in/abdelrahmanelgammalae">
+    <img src="https://img.shields.io/badge/LinkedIn-Abdelrahman%20Elgammal-blue?style=for-the-badge&logo=linkedin"/>
+  </a>
+</p>
+
+---
+
+### 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=abdelrahmanelgammal&show_icons=true&theme=default" />
+  <br>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abdelrahmanelgammal" />
+</p>
 
 ---
 
